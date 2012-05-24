@@ -25,6 +25,14 @@ Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][
 
 ...
 
+**Register a class for (de-) serialization with the LuposObjectInput/-OutputStream**
+
+...
+
+**Write a wrapper for displaying graph**
+
+...
+
 [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction]: https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/engine/operators/singleinput/federated/BitVectorFilterFunction.java
 [lupos.engine.operators.singleinput.ExpressionEvaluation.ExternalFunction]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/ExternalFunction.java
 [lupos.engine.operators.singleinput.ExpressionEvaluation.EvaluationVisitorImplementation]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/EvaluationVisitorImplementation.java
