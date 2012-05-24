@@ -29,7 +29,7 @@ Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][
 
 ...
 
-**Write a wrapper for displaying graph**
+**Write a wrapper for displaying graphs**
 
 ...
 
