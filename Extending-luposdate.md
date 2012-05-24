@@ -5,7 +5,7 @@ Furthermore, they must be registered via the method registerExternalFunction(nam
 
 Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][]
 
-**Exchanging the complete FILTER expression class**
+**Exchanging the complete FILTER evaluation class**
 ...
 
 **Exchanging the class for operator graph generation**
