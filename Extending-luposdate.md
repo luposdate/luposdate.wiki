@@ -29,6 +29,10 @@ Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][
 
 ...
 
+**Register classes for MIME type (de-) serialization for http communication of intermediate results/triples**
+
+...
+
 **Write a wrapper for displaying graphs**
 
 ...
