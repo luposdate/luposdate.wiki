@@ -7,4 +7,6 @@ There are many known issues in different areas such as:
   * backward-chaining engine (and later a hybrid engine)
   * tableau-based reasoner
 
+- Support of transactions
+
 Of course this is not meant to be a closed list...
