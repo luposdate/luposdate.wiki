@@ -12,5 +12,7 @@ We support indexing for large-scale datasets (disk based) and for medium-scale d
 
 If you want to use LUPOSDATE, please have a look at [[Starting points]]
 
+If you are interested in contributing to LUPOSDATE, you may have a look at our [[Known Issues]] site.
+
 [online-demo]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate-demo&L=1
 [project website]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate&L=1
