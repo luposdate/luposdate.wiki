@@ -6,15 +6,23 @@ Furthermore, they must be registered via the method registerExternalFunction(nam
 Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][]
 
 **Exchanging the complete FILTER evaluation class**
+
 ...
 
 **Exchanging the class for operator graph generation**
+
 ...
 
 **Create own operators to be executed in the operator graph (=query execution plan)**
+
 ...
 
 **Use new physical operators**
+
+...
+
+**Create own evaluators using e.g. different type of indices***
+
 ...
 
 [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction]: https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/engine/operators/singleinput/federated/BitVectorFilterFunction.java
