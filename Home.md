@@ -1,8 +1,16 @@
 Welcome to the luposdate wiki!
 
+Please see also our [project website][] as well as our [online-demo][] for further information on LUPOSDATE!
+
 LUPOSDATE is a Semantic Web database supporting
 
-- SPARQL 1.1
-- RIF
+- the RDF query language SPARQL 1.1
+- the rule language RIF BLD
+- RDFS and OWL2RL soon
+
+We support indexing for large-scale datasets (disk based) and for medium-scale datasets (memory based) as well as processing of (possibly infinite) data streams.
 
 If you want to use LUPOSDATE, please have a look at [[Starting points]]
+
+[online-demo]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate-demo&L=1
+[project website]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate&L=1
