@@ -21,7 +21,7 @@ Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][
 
 ...
 
-**Create own evaluators using e.g. different type of indices***
+**Create own evaluators using e.g. different type of indices**
 
 ...
 
