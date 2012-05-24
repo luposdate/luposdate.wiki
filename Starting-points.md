@@ -1,9 +1,9 @@
 Classes with which one can start testing luposdate:
 
-- Applet with nice GUI, but completely running in main memory:[lupos.gui.Demo_Applet][]
+- Applet with nice GUI, but completely running in main memory:[lupos.gui.Demo_Applet][] (use command line paramater eclipse)
 
 - GUI with access to most configuration parameters:
-[lupos.gui.GUI][] (use command line paramater eclipse)
+[lupos.gui.GUI][]
 
 - Class to generate an RDF3X index on disk:
 [lupos.engine.indexconstruction.RDF3XIndexConstruction][]
