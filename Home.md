@@ -12,9 +12,11 @@ LUPOSDATE is a Semantic Web database supporting
 
 We support indexing for large-scale datasets (disk based) and for medium-scale datasets (memory based) as well as processing of (possibly infinite) data streams.
 
-If you want to use LUPOSDATE, please have a look at [[Starting points]]
+If you want to use LUPOSDATE, please have a look at [[Starting points]].
 
 If you are interested in contributing to LUPOSDATE, you may have a look at our [[Known Issues]] site.
+
+LUPOSDATE is extensible in various ways. If you are interested in extending LUPOSDATE, please consider [[Extending LUPOSDATE]].
 
 [online-demo]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate-demo&L=1
 [project website]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate&L=1
