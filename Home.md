@@ -7,6 +7,7 @@ LUPOSDATE is a Semantic Web database supporting
 - the RDF query language SPARQL 1.1
 - the rule language RIF BLD
 - RDFS and OWL2RL soon
+- visual editing of SPARQL queries and RDF data (RIF rules soon)
 
 We support indexing for large-scale datasets (disk based) and for medium-scale datasets (memory based) as well as processing of (possibly infinite) data streams.
 
