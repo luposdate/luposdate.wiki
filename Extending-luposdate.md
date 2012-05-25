@@ -7,14 +7,14 @@ Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][
 
 **Exchanging the complete FILTER evaluation class**
 
-just set
+Just set
 [lupos.engine.operators.singleinput.Filter](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/Filter.java).evaluationVisitorClass
 to a new class. Default is
 [lupos.engine.operators.singleinput.ExpressionEvaluation.EvaluationVisitorImplementation][]
 
 **Exchanging the class for operator graph generation**
 
-...
+Just set [lupos.sparql1_1.operatorgraph.IndexOperatorGraphGenerator][].operatorGraphGeneratorClass to an own class extending [lupos.sparql1_1.operatorgraph.IndexOperatorGraphGenerator][]. Default is [lupos.sparql1_1.operatorgraph.IndexOperatorGraphGenerator][].
 
 **Create own operators to be executed in the operator graph (=query execution plan)**
 
@@ -43,3 +43,4 @@ to a new class. Default is
 [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction]: https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/engine/operators/singleinput/federated/BitVectorFilterFunction.java
 [lupos.engine.operators.singleinput.ExpressionEvaluation.ExternalFunction]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/ExternalFunction.java
 [lupos.engine.operators.singleinput.ExpressionEvaluation.EvaluationVisitorImplementation]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/EvaluationVisitorImplementation.java
+[lupos.sparql1_1.operatorgraph.IndexOperatorGraphGenerator]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/sparql1_1/operatorgraph/IndexOperatorGraphGenerator.java
