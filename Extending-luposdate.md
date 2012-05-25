@@ -42,7 +42,13 @@ Use the method
 
 **Register classes for MIME type (de-) serialization for http communication of intermediate results/triples**
 
-...
+For Serialization:
+
+[lupos.endpoint.server.Endpoint](https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/endpoint/server/Endpoint.java).registerFormatter
+
+For Deserialization:
+
+[lupos.endpoint.client.Client](https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/endpoint/client/Client.java).registerFormatReader
 
 **Write a wrapper for displaying graphs**
 
