@@ -37,7 +37,8 @@ Needs own classes for the root of an operatorgraph, new indices classes storing 
 
 **Register a class for (de-) serialization with the LuposObjectInput/-OutputStream**
 
-...
+Use the method 
+[lupos.io.Registration][].addDeSerializer. The class [lupos.io.Registration][] also contains a lot of examples how to write a DeSerializer.
 
 **Register classes for MIME type (de-) serialization for http communication of intermediate results/triples**
 
@@ -51,3 +52,4 @@ Needs own classes for the root of an operatorgraph, new indices classes storing 
 [lupos.engine.operators.singleinput.ExpressionEvaluation.ExternalFunction]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/ExternalFunction.java
 [lupos.engine.operators.singleinput.ExpressionEvaluation.EvaluationVisitorImplementation]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/EvaluationVisitorImplementation.java
 [lupos.sparql1_1.operatorgraph.IndexOperatorGraphGenerator]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/sparql1_1/operatorgraph/IndexOperatorGraphGenerator.java
+[lupos.io.Registration]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/io/Registration.java
