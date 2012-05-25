@@ -18,7 +18,7 @@ Just set [lupos.sparql1_1.operatorgraph.IndexOperatorGraphGenerator][].operatorG
 
 **Create own operators to be executed in the operator graph (=query execution plan)**
 
-...
+We deal with this topic on an own site ([[Creating own operators]]).
 
 **Use new physical operators**
 
