@@ -7,7 +7,10 @@ Example: [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction][
 
 **Exchanging the complete FILTER evaluation class**
 
-...
+just set
+[lupos.engine.operators.singleinput.Filter](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/Filter.java).evaluationVisitorClass
+to a new class. Default is
+[lupos.engine.operators.singleinput.ExpressionEvaluation.EvaluationVisitorImplementation][]
 
 **Exchanging the class for operator graph generation**
 
