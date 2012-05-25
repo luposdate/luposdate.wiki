@@ -33,7 +33,7 @@ lupos.optimizations.physical.PhysicalOptimizations.addReplacement("multiinput.jo
 
 **Create own evaluators using e.g. different type of indices**
 
-...
+Needs own classes for the root of an operatorgraph, new indices classes storing the triples, new index scan operators as well as new evaluator classes. See the evaluator classes [lupos.engine.evaluators.RDF3XQueryEvaluator](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/evaluators/RDF3XQueryEvaluator.java) and [lupos.engine.evaluators.MemoryIndexQueryEvaluator](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/evaluators/MemoryIndexQueryEvaluator.java) as starting point.
 
 **Register a class for (de-) serialization with the LuposObjectInput/-OutputStream**
 
