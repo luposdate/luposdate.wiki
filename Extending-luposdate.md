@@ -26,9 +26,9 @@ Use the static method
 [lupos.optimizations.physical.PhysicalOptimizations](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/optimizations/physical/PhysicalOptimizations.java).addReplacement.
 
 Example: Replacing the logical [lupos.engine.operators.multiinput.join.Join](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/multiinput/join/Join.java) operator by the physical join operator [lupos.engine.operators.multiinput.join.HashMapIndexJoin](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/multiinput/join/HashMapIndexJoin.java) during physical optimization:
-'''java
-addReplacement("multiinput.join.", "Join", "HashMapIndexJoin");
-'''
+```java
+lupos.optimizations.physical.PhysicalOptimizations.addReplacement("multiinput.join.", "Join", "HashMapIndexJoin");
+```
 
 
 **Create own evaluators using e.g. different type of indices**
