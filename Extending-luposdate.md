@@ -52,7 +52,12 @@ For Deserialization:
 
 **Write a wrapper for displaying graphs**
 
-...
+Extend the class [lupos.gui.operatorgraph.graphwrapper.GraphWrapper](https://github.com/luposdate/luposdate/blob/master/operatorgraph/src/main/java/lupos/gui/operatorgraph/graphwrapper/GraphWrapper.java). There are several examples in the same package such as [lupos.gui.operatorgraph.graphwrapper.GraphWrapperAST](https://github.com/luposdate/luposdate/blob/master/operatorgraph/src/main/java/lupos/gui/operatorgraph/graphwrapper/GraphWrapperAST.java).
+
+Then a graph can be displayed e.g. by
+```java
+new lupos.gui.operatorgraph.viewer.Viewer(graphWrapper, "Graph", false, false);
+```
 
 [lupos.engine.operators.singleinput.federated.BitVectorFilterFunction]: https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/engine/operators/singleinput/federated/BitVectorFilterFunction.java
 [lupos.engine.operators.singleinput.ExpressionEvaluation.ExternalFunction]: https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/operators/singleinput/ExpressionEvaluation/ExternalFunction.java
