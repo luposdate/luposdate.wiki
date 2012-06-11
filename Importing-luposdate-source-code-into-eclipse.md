@@ -1,4 +1,4 @@
-You need to install the maven plugin into eclipse, if its not already installed.
+You need to install the maven plugin into eclipse, if it is not already installed.
 
 After you have downloaded the LUPOSDATE source code, please use the File -> Import... menu item.
 
