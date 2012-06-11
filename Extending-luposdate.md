@@ -18,7 +18,7 @@ Just set [lupos.datastructures.bindings.Bindings](https://github.com/luposdate/l
 [lupos.datastructures.bindings.BindingsArray](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/datastructures/bindings/BindingsArray.java).class, which is usually the fastest one.
 However, BindingsArray uses internally a static map for mapping the variable values to positions in an array and is thus only suitable for local processing of one query (at a certain time).
 For parallel processing of several queries or for distributed scenarios,
-[lupos.datastructures.bindings.BindingsMap](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/datastructures/bindings/BindingsMap.java).class is more suitable, which does not have the mentioned disadvantages. Sometimes it may be intersting to use [lupos.datastructures.bindings.BindingsArrayReadTriples](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/datastructures/bindings/BindingsReadTriples.java).class, which logs all read triples of the current query necessary for its evaluation.
+[lupos.datastructures.bindings.BindingsMap](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/datastructures/bindings/BindingsMap.java).class is more suitable, which does not have the mentioned disadvantages. Sometimes it may be intersting to use [lupos.datastructures.bindings.BindingsArrayReadTriples](https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/datastructures/bindings/BindingsArrayReadTriples.java).class, which logs all read triples of the current query necessary for its evaluation.
 
 **Exchanging the class for operator graph generation**
 
