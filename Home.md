@@ -20,5 +20,7 @@ If you are interested in contributing to LUPOSDATE, you may have a look at our [
 
 LUPOSDATE is extensible in various ways. If you are interested in extending LUPOSDATE, please consider [[Extending LUPOSDATE]].
 
+We have also a [[Link Page]] for general information about Semantic Web and related topics.
+
 [online-demo]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate-demo&L=1
 [project website]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate&L=1
