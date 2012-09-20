@@ -22,5 +22,7 @@ LUPOSDATE is extensible in various ways. If you are interested in extending LUPO
 
 We have also a [[Link Page]] for general information about Semantic Web and related topics.
 
+See also our [[Contributors]] site for a list of contributors.
+
 [online-demo]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate-demo&L=1
 [project website]:http://www.ifis.uni-luebeck.de/index.php?id=luposdate&L=1
