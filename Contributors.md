@@ -1,0 +1,21 @@
+The following list contains some contributors to LUPOSDATE and their areas they worked in. The list is not complete and especially does not contain those who worked on and with LUPOSDATE, but their code did not find the way into github. Many contributors are students at the University of Lübeck, which did their bachelor/master thesis, student research projects or student jobs. The list is not ordered in any way.
+
+* Jinghua Groppe, core system
+* Sven Groppe, whole system
+* Andreas Schleifer, graph visualization, query/data/rule editor
+* Nabil Chouaieb, federated queries
+* Jan Philipp Lührig, Börge Kordts and Anna Hüttig, syntax highlighting
+* Marcin Poholski, Luisa von Radziewsky and Philipp Harms, subqueries, minus and (not) exists
+* Henrik Berndt and Hendrik Kasperczyk, select-expressions, bind, bindings, aggregation functions, group-by-having
+* Tobias Krüger and Christopher Schramm, SPARQL 1.1 paths
+* Jens Kluttig, RIF evaluator
+* Dana Linnepe, logical optimization for RDFS
+* Jan Kolbaum, CoreSPARQL
+* Matthias Samsel, SPARQL 1.0 testcases
+* Sven-Erik Pfeiffer, SPARQL 1.0 testcases
+* Thimor Bohn, command line parser
+* Friedemann Wesner, optimization rules
+* Peter Kliesch, stepwise evaluation demo
+* Markus Nakhlah, stepwise evaluation demo
+* Sebastian Hungerecker, core system
+* Sebastian Ebers, core system 
