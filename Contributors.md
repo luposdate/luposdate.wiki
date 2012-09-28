@@ -5,6 +5,7 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Andreas Schleifer, graph visualization, query/data/rule editor
 * Nabil Chouaieb, federated queries
 * Hendrik Marx, RIF rules generation based on RDFS/OWL ontologies
+* Tobias Bielfeld, graph layout algorithms
 * Jan Philipp Lührig, Börge Kordts and Anna Hüttig, syntax highlighting
 * Marcin Poholski, Luisa von Radziewsky and Philipp Harms, subqueries, minus and (not) exists
 * Henrik Berndt and Hendrik Kasperczyk, select-expressions, bind, bindings, aggregation functions, group-by-having
