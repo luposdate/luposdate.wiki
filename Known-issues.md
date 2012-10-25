@@ -9,6 +9,7 @@ There are many known issues in different areas such as:
 
 - The visual editors may be improved
   * the visual SPARQL editor may be updated to support the upcoming SPARQL 1.1
+  * the visual RIF editor does not support facts in the moment
   * the visual RIF editor is quite buggy in the moment, any help there to remove bugs is also welcome
 
 - Support of transactions
