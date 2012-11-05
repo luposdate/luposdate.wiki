@@ -1,5 +1,7 @@
 Welcome to the luposdate wiki!
 
+This is a [repository of LUPOSDATE](https://github.com/luposdate/luposdate), a Semantic Web Database Management System developed by [IFIS](http://www.ifis.uni-luebeck.de/) at the [University of Lübeck](http://www.uni-luebeck.de/).
+
 Please see also our [project website][] as well as our [online-demo][] for further information on LUPOSDATE!
 
 LUPOSDATE is a Semantic Web database supporting
