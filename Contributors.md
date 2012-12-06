@@ -22,3 +22,5 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Markus Nakhlah, stepwise evaluation demo
 * Sebastian Hungerecker, core system
 * Sebastian Ebers, core system 
+* Florian Kalis, Matthias Samsel and Kristina Fell, EBay Producer
+* Jan Fechner, Internet of Events
