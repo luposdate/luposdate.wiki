@@ -11,6 +11,7 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Marcin Poholski, Luisa von Radziewsky and Philipp Harms, subqueries, minus and (not) exists
 * Henrik Berndt and Hendrik Kasperczyk, select-expressions, bind, bindings, aggregation functions, group-by-having
 * Tobias Krüger and Christopher Schramm, SPARQL 1.1 paths
+* Christopher Schramm, optimized evaluation of SPARQL 1.1 paths
 * Jens Kluttig, RIF evaluator
 * Dana Linnepe, logical optimization for RDFS
 * Jan Kolbaum, CoreSPARQL
