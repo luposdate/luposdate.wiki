@@ -26,3 +26,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Florian Kalis, Matthias Samsel and Kristina Fell, EBay Producer
 * Jan Fechner, Internet of Events
 * Florian Kalis, patricia trie implementations
+* Sven Ott, DBDelayProducer, ProducerBaseNoDuplicates
