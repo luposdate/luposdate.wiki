@@ -27,3 +27,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Jan Fechner, Internet of Events
 * Florian Kalis, patricia trie implementations
 * Sven Ott, Julian Weiß, DBDelayProducer, ProducerBaseNoDuplicates
+* Tanja Kutzner, Svenja Anderson, WeatherProducer
