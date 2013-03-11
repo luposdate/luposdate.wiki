@@ -28,3 +28,5 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Florian Kalis, patricia trie implementations
 * Sven Ott, Julian Weiß, DBDelayProducer, ProducerBaseNoDuplicates
 * Tanja Kutzner, Svenja Anderson, WeatherProducer
+* Florian Thaeter, Stefan Auwetter, Alexander Ohlei, Web Page Producer and WindFinder-, WaterTemperature-, LottoProducer
+* Guillaume Assaud, Jannik Piper, Producer for events of international cities
