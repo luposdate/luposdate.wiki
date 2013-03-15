@@ -27,7 +27,7 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Jan Fechner, Internet of Events
 * Florian Kalis, patricia trie implementations
 * Sven Ott, Julian Weiß, DBDelayProducer, MensaProducer, ProducerBaseNoDuplicates, SlidingInWindow (as action in internet of events)
-* Tanja Kutzner, Svenja Anderson, WeatherProducer
+* Tanja Kutzner, Svenja Anderson, WeatherProducer, MoonProducer
 * Florian Thaeter, Stefan Auwetter, Alexander Ohlei, Web Page Producer and WindFinder-, WaterTemperature-, LottoProducer
 * Guillaume Assaud, Christopher Gudat, Producer for events of international cities, FinanceProducer via YQL
 * Jannik Piper, Fadi Sihwail, News Feed Producer, which annotates news with DBPedia data
