@@ -31,3 +31,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Florian Thaeter, Stefan Auwetter, Alexander Ohlei, Web Page Producer and WindFinder-, WaterTemperature-, LottoProducer
 * Guillaume Assaud, Christopher Gudat, Producer for events of international cities, FinanceProducer via YQL
 * Jannik Piper, Fadi Sihwail, News Feed Producer, which annotates news with DBPedia data
+* Christian Jäger, Florian Petermann, HTML page generator for the internet of events
