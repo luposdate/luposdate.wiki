@@ -14,6 +14,8 @@ LUPOSDATE is a Semantic Web database supporting
 
 We support indexing for large-scale datasets (disk based) and for medium-scale datasets (memory based) as well as processing of (possibly infinite) data streams.
 
+If you want to use LUPOSDATE, please follow the link [[LUPOSDATE in Maven Projects]].
+
 If you want to compile the source code, please consider [[Importing LUPOSDATE source code into eclipse]].
 
 If you want to use LUPOSDATE, please have a look at [[Starting points]].
