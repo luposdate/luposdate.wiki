@@ -33,3 +33,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Jannik Piper, Fadi Sihwail, News Feed Producer, which annotates news with DBPedia data
 * Christian Jäger, Florian Petermann, HTML page generator for the internet of events
 * Andreas Horn, Marten Heidemeyer, Generation of charts for the internet of events
+* Andreas Haller, Thomas Kiencke, Sebastian Walther, Mario David, distributed storage and processing
