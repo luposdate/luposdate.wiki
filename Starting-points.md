@@ -6,7 +6,7 @@ Classes with which one can start testing luposdate:
 [lupos.gui.GUI][]
 
 - Class to generate an RDF3X index on disk:
-[lupos.engine.indexconstruction.RDF3XIndexConstruction][]
+[lupos.engine.indexconstruction.FastRDF3XIndexConstruction][]
 
 - Classes showing the usage of the api for evaluating SPARQL queries: 
 [lupos.test.TestRDF3XEngine][],
@@ -29,4 +29,4 @@ It is recommended to set the space the vm reserves higher by e.g. -xmX768M.
 [lupos.test.TestStream]:https://github.com/luposdate/luposdate/tree/master/core/src/test/java/lupos/test/TestStream.java
 [lupos.test.TestRIFEngine]:https://github.com/luposdate/luposdate/blob/master/rif/src/test/java/lupos/test/TestRIFEngine.java
 [lupos.endpoint.server.Endpoint]:https://github.com/luposdate/luposdate/blob/master/endpoint/src/main/java/lupos/endpoint/server/Endpoint.java
-[lupos.engine.indexconstruction.RDF3XIndexConstruction]:https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/indexconstruction/RDF3XIndexConstruction.java
+[lupos.engine.indexconstruction.FastRDF3XIndexConstruction]:https://github.com/luposdate/luposdate/blob/master/core/src/main/java/lupos/engine/indexconstruction/FastRDF3XIndexConstruction.java
