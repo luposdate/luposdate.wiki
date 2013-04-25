@@ -34,3 +34,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Christian Jäger, Florian Petermann, HTML page generator for the internet of events
 * Andreas Horn, Marten Heidemeyer, Generation of charts for the internet of events
 * Andreas Haller, Thomas Kiencke, Sebastian Walther, Mario David, distributed storage and processing
+* Richard Mietz, geosparql module
