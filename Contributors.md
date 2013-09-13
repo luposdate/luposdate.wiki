@@ -35,3 +35,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Andreas Horn, Marten Heidemeyer, Generation of charts for the internet of events
 * Andreas Haller, Thomas Kiencke, Sebastian Walther, Mario David, distributed storage and processing
 * Richard Mietz, geosparql module
+* Jan Kopetz, autocomplete module
