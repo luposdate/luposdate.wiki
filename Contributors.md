@@ -36,3 +36,5 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Andreas Haller, Thomas Kiencke, Sebastian Walther, Mario David, distributed storage and processing
 * Richard Mietz, geosparql module
 * Jan Kopetz, autocomplete module
+* Katja Knof, non-blocking disk based join
+* Bjørn Eberhardt, distributedp2p module
