@@ -19,7 +19,7 @@ Classes with which one can start testing luposdate:
 - Class for starting a sparql endpoint:
 [lupos.endpoint.server.Endpoint][]
 
-It is recommended to set the space the vm reserves higher by e.g. -xmX768M.
+It is recommended to set the space the vm reserves higher by e.g. -Xmx768M.
 
 
 [lupos.gui.Demo_Applet]: https://github.com/luposdate/luposdate/blob/master/gui/src/main/java/lupos/gui/Demo_Applet.java
