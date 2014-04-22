@@ -38,3 +38,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Jan Kopetz, autocomplete module
 * Katja Knof, non-blocking disk based join
 * Bjørn Eberhardt, distributedp2p module
+* Denis Fäcke, simplified fractal tree
