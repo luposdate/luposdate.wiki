@@ -40,3 +40,4 @@ The following list contains some contributors to LUPOSDATE and their areas they 
 * Bjørn Eberhardt, distributedp2p module
 * Denis Fäcke, simplified fractal tree
 * André Vogt, Subsumptive Demand Transformation (variant of the Magic Sets approach)
+* Maike Herting, LSM tree
